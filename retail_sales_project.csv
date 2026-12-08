@@ -1,0 +1,97 @@
+order_id,order_date,customer_id,customer_name,city,country,product_id,product_name,category,quantity,unit_price,total_amount,order_status
+O1001,08/01/2026,C001,Amina Hassan,Nairobi,Kenya,P002,Office Chair,Furniture,6,149.5,897,Completed
+O1002,22/01/2026,C003,Grace Otieno,Kisumu,Kenya,P004,Laptop Stand,Electronics,6,39.99,239.94,Completed
+O1003,02/01/2026,C002,John Mwangi,Nairobi,Kenya,P009,Water Bottle,Accessories,5,15,75,Pending
+O1004,17/01/2026,C002,John Mwangi,Nairobi,Kenya,P001,Espresso Machine,Appliances,2,299.99,599.98,Completed
+O1005,23/01/2026,C001,Amina Hassan,Nairobi,Kenya,P010,Backpack,Accessories,5,45.25,226.25,Completed
+O1006,19/01/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P009,Water Bottle,Accessories,2,15,30,Pending
+O1007,11/01/2026,C001,Amina Hassan,Nairobi,Kenya,P005,Desk Lamp,Furniture,2,34.75,69.5,Pending
+O1008,04/01/2026,C003,Grace Otieno,Kisumu,Kenya,P005,Desk Lamp,Furniture,2,34.75,69.5,Completed
+O1009,28/02/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P002,Office Chair,Furniture,1,149.5,149.5,Completed
+O1010,24/02/2026,C010,Brian Omondi,Mombasa,Kenya,P006,Bluetooth Speaker,Electronics,3,59,177,Completed
+O1011,03/02/2026,C009,Esther Mutua,Machakos,Kenya,P008,Pen Set,Stationery,1,18.5,18.5,Pending
+O1012,28/02/2026,C005,Fatuma Ali,Mombasa,Kenya,P009,Water Bottle,Accessories,6,15,90,Cancelled
+O1013,02/02/2026,C010,Brian Omondi,Mombasa,Kenya,P006,Bluetooth Speaker,Electronics,2,59,118,Completed
+O1014,28/02/2026,C005,Fatuma Ali,Mombasa,Kenya,P004,Laptop Stand,Electronics,1,39.99,39.99,Completed
+O1015,21/02/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P002,Office Chair,Furniture,3,149.5,448.5,Pending
+O1016,07/02/2026,C003,Grace Otieno,Kisumu,Kenya,P006,Bluetooth Speaker,Electronics,3,59,177,Completed
+O1017,18/03/2026,C002,John Mwangi,Nairobi,Kenya,P005,Desk Lamp,Furniture,5,34.75,173.75,Completed
+O1018,09/03/2026,C003,Grace Otieno,Kisumu,Kenya,P004,Laptop Stand,Electronics,4,39.99,159.96,Pending
+O1019,27/03/2026,C004,Peter Kimani,Nakuru,Kenya,P009,Water Bottle,Accessories,6,15,90,Completed
+O1020,13/03/2026,C004,Peter Kimani,Nakuru,Kenya,P001,Espresso Machine,Appliances,1,299.99,299.99,Completed
+O1021,23/03/2026,C002,John Mwangi,Nairobi,Kenya,P005,Desk Lamp,Furniture,2,34.75,69.5,Cancelled
+O1022,13/03/2026,C004,Peter Kimani,Nakuru,Kenya,P006,Bluetooth Speaker,Electronics,6,59,354,Pending
+O1023,08/03/2026,C003,Grace Otieno,Kisumu,Kenya,P008,Pen Set,Stationery,3,18.5,55.5,Completed
+O1024,14/03/2026,C009,Esther Mutua,Machakos,Kenya,P009,Water Bottle,Accessories,3,15,45,Cancelled
+O1025,05/04/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P010,Backpack,Accessories,3,45.25,135.75,Completed
+O1026,28/04/2026,C008,Samuel Kariuki,Nairobi,Kenya,P009,Water Bottle,Accessories,1,15,15,Completed
+O1027,26/04/2026,C003,Grace Otieno,Kisumu,Kenya,P002,Office Chair,Furniture,6,149.5,897,Completed
+O1028,13/04/2026,C010,Brian Omondi,Mombasa,Kenya,P007,Notebook Pack,Stationery,1,12.99,12.99,Pending
+O1029,18/04/2026,C008,Samuel Kariuki,Nairobi,Kenya,P010,Backpack,Accessories,5,45.25,226.25,Completed
+O1030,25/04/2026,C002,John Mwangi,Nairobi,Kenya,P001,Espresso Machine,Appliances,6,299.99,1799.94,Cancelled
+O1031,14/04/2026,C006,David Ochieng,Kisumu,Kenya,P005,Desk Lamp,Furniture,1,34.75,34.75,Completed
+O1032,17/04/2026,C008,Samuel Kariuki,Nairobi,Kenya,P003,Wireless Mouse,Electronics,1,24.99,24.99,Completed
+O1033,27/05/2026,C009,Esther Mutua,Machakos,Kenya,P003,Wireless Mouse,Electronics,1,24.99,24.99,Completed
+O1034,12/05/2026,C010,Brian Omondi,Mombasa,Kenya,P009,Water Bottle,Accessories,2,15,30,Completed
+O1035,20/05/2026,C009,Esther Mutua,Machakos,Kenya,P003,Wireless Mouse,Electronics,5,24.99,124.95,Completed
+O1036,12/05/2026,C008,Samuel Kariuki,Nairobi,Kenya,P006,Bluetooth Speaker,Electronics,1,59,59,Completed
+O1037,19/05/2026,C004,Peter Kimani,Nakuru,Kenya,P005,Desk Lamp,Furniture,1,34.75,34.75,Completed
+O1038,27/05/2026,C002,John Mwangi,Nairobi,Kenya,P002,Office Chair,Furniture,6,149.5,897,Pending
+O1039,22/05/2026,C009,Esther Mutua,Machakos,Kenya,P002,Office Chair,Furniture,2,149.5,299,Completed
+O1040,17/05/2026,C009,Esther Mutua,Machakos,Kenya,P008,Pen Set,Stationery,2,18.5,37,Completed
+O1041,25/06/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P010,Backpack,Accessories,2,45.25,90.5,Cancelled
+O1042,15/06/2026,C005,Fatuma Ali,Mombasa,Kenya,P004,Laptop Stand,Electronics,4,39.99,159.96,Completed
+O1043,08/06/2026,C008,Samuel Kariuki,Nairobi,Kenya,P009,Water Bottle,Accessories,1,15,15,Completed
+O1044,18/06/2026,C006,David Ochieng,Kisumu,Kenya,P002,Office Chair,Furniture,1,149.5,149.5,Cancelled
+O1045,03/06/2026,C010,Brian Omondi,Mombasa,Kenya,P004,Laptop Stand,Electronics,2,39.99,79.98,Completed
+O1046,28/06/2026,C004,Peter Kimani,Nakuru,Kenya,P001,Espresso Machine,Appliances,1,299.99,299.99,Completed
+O1047,09/06/2026,C002,John Mwangi,Nairobi,Kenya,P006,Bluetooth Speaker,Electronics,5,59,295,Completed
+O1048,24/06/2026,C004,Peter Kimani,Nakuru,Kenya,P008,Pen Set,Stationery,5,18.5,92.5,Completed
+O1049,26/07/2026,C010,Brian Omondi,Mombasa,Kenya,P010,Backpack,Accessories,4,45.25,181,Completed
+O1050,04/07/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P008,Pen Set,Stationery,2,18.5,37,Completed
+O1051,15/07/2026,C006,David Ochieng,Kisumu,Kenya,P007,Notebook Pack,Stationery,4,12.99,51.96,Pending
+O1052,24/07/2026,C002,John Mwangi,Nairobi,Kenya,P001,Espresso Machine,Appliances,1,299.99,299.99,Pending
+O1053,07/07/2026,C002,John Mwangi,Nairobi,Kenya,P006,Bluetooth Speaker,Electronics,2,59,118,Completed
+O1054,06/07/2026,C008,Samuel Kariuki,Nairobi,Kenya,P009,Water Bottle,Accessories,2,15,30,Pending
+O1055,15/07/2026,C008,Samuel Kariuki,Nairobi,Kenya,P005,Desk Lamp,Furniture,2,34.75,69.5,Completed
+O1056,27/07/2026,C002,John Mwangi,Nairobi,Kenya,P009,Water Bottle,Accessories,1,15,15,Cancelled
+O1057,14/08/2026,C002,John Mwangi,Nairobi,Kenya,P001,Espresso Machine,Appliances,2,299.99,599.98,Completed
+O1058,02/08/2026,C008,Samuel Kariuki,Nairobi,Kenya,P008,Pen Set,Stationery,2,18.5,37,Pending
+O1059,09/08/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P003,Wireless Mouse,Electronics,1,24.99,24.99,Pending
+O1060,22/08/2026,C005,Fatuma Ali,Mombasa,Kenya,P008,Pen Set,Stationery,4,18.5,74,Cancelled
+O1061,07/08/2026,C003,Grace Otieno,Kisumu,Kenya,P008,Pen Set,Stationery,2,18.5,37,Completed
+O1062,02/08/2026,C010,Brian Omondi,Mombasa,Kenya,P001,Espresso Machine,Appliances,6,299.99,1799.94,Cancelled
+O1063,16/08/2026,C001,Amina Hassan,Nairobi,Kenya,P006,Bluetooth Speaker,Electronics,1,59,59,Cancelled
+O1064,17/08/2026,C009,Esther Mutua,Machakos,Kenya,P009,Water Bottle,Accessories,2,15,30,Completed
+O1065,03/09/2026,C003,Grace Otieno,Kisumu,Kenya,P002,Office Chair,Furniture,1,149.5,149.5,Cancelled
+O1066,08/09/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P004,Laptop Stand,Electronics,1,39.99,39.99,Cancelled
+O1067,03/09/2026,C010,Brian Omondi,Mombasa,Kenya,P010,Backpack,Accessories,1,45.25,45.25,Cancelled
+O1068,11/09/2026,C010,Brian Omondi,Mombasa,Kenya,P007,Notebook Pack,Stationery,5,12.99,64.95,Cancelled
+O1069,08/09/2026,C004,Peter Kimani,Nakuru,Kenya,P005,Desk Lamp,Furniture,6,34.75,208.5,Completed
+O1070,15/09/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P005,Desk Lamp,Furniture,2,34.75,69.5,Completed
+O1071,20/09/2026,C002,John Mwangi,Nairobi,Kenya,P006,Bluetooth Speaker,Electronics,1,59,59,Pending
+O1072,07/09/2026,C002,John Mwangi,Nairobi,Kenya,P010,Backpack,Accessories,1,45.25,45.25,Cancelled
+O1073,03/10/2026,C005,Fatuma Ali,Mombasa,Kenya,P009,Water Bottle,Accessories,2,15,30,Completed
+O1074,15/10/2026,C006,David Ochieng,Kisumu,Kenya,P004,Laptop Stand,Electronics,3,39.99,119.97,Completed
+O1075,01/10/2026,C005,Fatuma Ali,Mombasa,Kenya,P009,Water Bottle,Accessories,5,15,75,Cancelled
+O1076,05/10/2026,C005,Fatuma Ali,Mombasa,Kenya,P009,Water Bottle,Accessories,6,15,90,Completed
+O1077,05/10/2026,C002,John Mwangi,Nairobi,Kenya,P005,Desk Lamp,Furniture,1,34.75,34.75,Cancelled
+O1078,23/10/2026,C005,Fatuma Ali,Mombasa,Kenya,P005,Desk Lamp,Furniture,5,34.75,173.75,Completed
+O1079,17/10/2026,C004,Peter Kimani,Nakuru,Kenya,P006,Bluetooth Speaker,Electronics,6,59,354,Completed
+O1080,21/10/2026,C005,Fatuma Ali,Mombasa,Kenya,P008,Pen Set,Stationery,1,18.5,18.5,Completed
+O1081,11/11/2026,C005,Fatuma Ali,Mombasa,Kenya,P007,Notebook Pack,Stationery,1,12.99,12.99,Completed
+O1082,18/11/2026,C005,Fatuma Ali,Mombasa,Kenya,P003,Wireless Mouse,Electronics,2,24.99,49.98,Pending
+O1083,03/11/2026,C009,Esther Mutua,Machakos,Kenya,P007,Notebook Pack,Stationery,1,12.99,12.99,Completed
+O1084,19/11/2026,C009,Esther Mutua,Machakos,Kenya,P003,Wireless Mouse,Electronics,1,24.99,24.99,Completed
+O1085,02/11/2026,C003,Grace Otieno,Kisumu,Kenya,P009,Water Bottle,Accessories,4,15,60,Completed
+O1086,07/11/2026,C006,David Ochieng,Kisumu,Kenya,P005,Desk Lamp,Furniture,1,34.75,34.75,Completed
+O1087,28/11/2026,C002,John Mwangi,Nairobi,Kenya,P004,Laptop Stand,Electronics,3,39.99,119.97,Cancelled
+O1088,08/11/2026,C010,Brian Omondi,Mombasa,Kenya,P007,Notebook Pack,Stationery,6,12.99,77.94,Completed
+O1089,06/12/2026,C003,Grace Otieno,Kisumu,Kenya,P003,Wireless Mouse,Electronics,4,24.99,99.96,Completed
+O1090,09/12/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P006,Bluetooth Speaker,Electronics,6,59,354,Completed
+O1091,28/12/2026,C002,John Mwangi,Nairobi,Kenya,P003,Wireless Mouse,Electronics,4,24.99,99.96,Completed
+O1092,12/12/2026,C004,Peter Kimani,Nakuru,Kenya,P008,Pen Set,Stationery,2,18.5,37,Pending
+O1093,22/12/2026,C004,Peter Kimani,Nakuru,Kenya,P005,Desk Lamp,Furniture,2,34.75,69.5,Completed
+O1094,28/12/2026,C007,Lucy Wanjiru,Nakuru,Kenya,P004,Laptop Stand,Electronics,3,39.99,119.97,Completed
+O1095,13/12/2026,C005,Fatuma Ali,Mombasa,Kenya,P002,Office Chair,Furniture,3,149.5,448.5,Cancelled
+O1096,09/12/2026,C006,David Ochieng,Kisumu,Kenya,P009,Water Bottle,Accessories,1,15,15,Completed
