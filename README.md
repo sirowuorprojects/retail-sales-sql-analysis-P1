@@ -396,5 +396,5 @@ WHERE order_status = 'Completed';
 
 ## Author
 
-**[Your Name]**  
-GitHub: [your-github-username](https://github.com/your-github-username)
+**[ISAAC OWUOR OMBEDHO]**  
+GitHub: [OWUORISAAC](https://github.com/owuorisaac)
